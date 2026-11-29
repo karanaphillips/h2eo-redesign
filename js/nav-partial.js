@@ -106,6 +106,7 @@
         <h5>Company</h5>
         <ul class="footer-links-list">
           <li><a href="about.html">About H2EO</a></li>
+          <li><a href="index.html#books">Books</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="https://h2eoacademy.com/login">Sign In</a></li>
         </ul>
